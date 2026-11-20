@@ -4,3 +4,5 @@
 .Ruserdata
 .Rproj
 NSE_Analyses.Rproj
+.env
+__pycache__

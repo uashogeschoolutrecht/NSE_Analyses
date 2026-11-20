@@ -1,0 +1,6 @@
+pyodbc
+pandas
+azure-identity
+azure-keyvault-secrets
+adal
+python-dotenv
